@@ -21,4 +21,13 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
     }
+
+    String[] taskTitles = {
+            "パンを買う",
+            "野菜を切る",
+            "洗濯物を干す"
+    };
+    ToDoList todo = new ToDoList(taskTitles);
+
+
 }
